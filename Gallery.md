@@ -1,61 +1,13 @@
 # Gallery
 
-The screens of the skin, grouped by kind. The pictures were taken with test texts at the native resolution of the display (396x240 pixels) and are shown at half size here. Click a picture to see it in full size.
+Screens from `skin_display.xml`, at the panel's native 396x240 resolution.
 
-## Television
-
-[![Channel list](gallery/small/ChannelSelectionSummary.png)](gallery/ChannelSelectionSummary.png)
-[![Guide](gallery/small/EPGSelectionSummary.png)](gallery/EPGSelectionSummary.png)
-[![Guide (multi)](gallery/small/EPGSelectionMultiSummary.png)](gallery/EPGSelectionMultiSummary.png)
-[![Guide (graphical)](gallery/small/GraphicalEPGSummary.png)](gallery/GraphicalEPGSummary.png)
-[![Guide (graphical, in the infobar)](gallery/small/GraphicalInfoBarEPGSummary.png)](gallery/GraphicalInfoBarEPGSummary.png)
-[![Number zap](gallery/small/NumberZapSummary.png)](gallery/NumberZapSummary.png)
-[![Event information](gallery/small/EventViewSummary.png)](gallery/EventViewSummary.png)
-[![Event information (simple)](gallery/small/EventViewSimpleSummary.png)](gallery/EventViewSimpleSummary.png)
-
-In this order: Channel list, Guide, Guide (multi), Guide (graphical), Guide (graphical, in the infobar), Number zap, Event information, Event information (simple).
-
-## Movies
-
-[![Movie player](gallery/small/InfoBarMoviePlayerSummary.png)](gallery/InfoBarMoviePlayerSummary.png)
-[![Movie list](gallery/small/MovieSelectionSummary.png)](gallery/MovieSelectionSummary.png)
-
-In this order: Movie player, Movie list.
-
-## Menus and lists
-
-[![Menu](gallery/small/MenuSummary.png)](gallery/MenuSummary.png)
-[![Setup](gallery/small/SetupSummary.png)](gallery/SetupSummary.png)
-[![Plugin browser](gallery/small/PluginBrowserSummary.png)](gallery/PluginBrowserSummary.png)
-[![Skin selector](gallery/small/SkinSelectorSummary.png)](gallery/SkinSelectorSummary.png)
-[![Language selection](gallery/small/LanguageSelectionSummary.png)](gallery/LanguageSelectionSummary.png)
-[![Tuner selection](gallery/small/NimSelectionSummary.png)](gallery/NimSelectionSummary.png)
-[![Input devices](gallery/small/InputDeviceSelectionSummary.png)](gallery/InputDeviceSelectionSummary.png)
-
-In this order: Menu, Setup, Plugin browser, Skin selector, Language selection, Tuner selection, Input devices.
-
-## Dialogs and wizards
-
-[![Choice box](gallery/small/ChoiceBoxSummary.png)](gallery/ChoiceBoxSummary.png)
-[![Message box](gallery/small/MessageBoxSummary.png)](gallery/MessageBoxSummary.png)
-[![Message box (simple)](gallery/small/MessageBoxSimpleSummary.png)](gallery/MessageBoxSimpleSummary.png)
-[![Message box in a wizard](gallery/small/MessageBoxWizardSummary.png)](gallery/MessageBoxWizardSummary.png)
-[![Wizard](gallery/small/WizardSummary.png)](gallery/WizardSummary.png)
-[![Language wizard](gallery/small/LanguageWizardSummary.png)](gallery/LanguageWizardSummary.png)
-
-In this order: Choice box, Message box, Message box (simple), Message box in a wizard, Wizard, Language wizard.
-
-## Timers
-
-[![Timer list](gallery/small/TimerEditListSummary.png)](gallery/TimerEditListSummary.png)
-[![Power timer list](gallery/small/PowerTimerEditListSummary.png)](gallery/PowerTimerEditListSummary.png)
-
-In this order: Timer list, Power timer list.
-
-## System
-
-[![About](gallery/small/AboutSummary.png)](gallery/AboutSummary.png)
-[![Service information](gallery/small/ServiceInfoSummary.png)](gallery/ServiceInfoSummary.png)
-[![Commit information](gallery/small/CommitInfoSummary.png)](gallery/CommitInfoSummary.png)
-
-In this order: About, Service information, Commit information.
+|  |  |  |  |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/ChannelSelectionSummary.png" width="260" alt="ChannelSelectionSummary"> | <img src="gallery/EPGSelectionSummary.png" width="260" alt="EPGSelectionSummary"> | <img src="gallery/EPGSelectionMultiSummary.png" width="260" alt="EPGSelectionMultiSummary"> | <img src="gallery/GraphicalEPGSummary.png" width="260" alt="GraphicalEPGSummary"> |
+| <img src="gallery/GraphicalInfoBarEPGSummary.png" width="260" alt="GraphicalInfoBarEPGSummary"> | <img src="gallery/NumberZapSummary.png" width="260" alt="NumberZapSummary"> | <img src="gallery/EventViewSummary.png" width="260" alt="EventViewSummary"> | <img src="gallery/EventViewSimpleSummary.png" width="260" alt="EventViewSimpleSummary"> |
+| <img src="gallery/InfoBarMoviePlayerSummary.png" width="260" alt="InfoBarMoviePlayerSummary"> | <img src="gallery/MovieSelectionSummary.png" width="260" alt="MovieSelectionSummary"> | <img src="gallery/MenuSummary.png" width="260" alt="MenuSummary"> | <img src="gallery/SetupSummary.png" width="260" alt="SetupSummary"> |
+| <img src="gallery/PluginBrowserSummary.png" width="260" alt="PluginBrowserSummary"> | <img src="gallery/SkinSelectorSummary.png" width="260" alt="SkinSelectorSummary"> | <img src="gallery/LanguageSelectionSummary.png" width="260" alt="LanguageSelectionSummary"> | <img src="gallery/NimSelectionSummary.png" width="260" alt="NimSelectionSummary"> |
+| <img src="gallery/InputDeviceSelectionSummary.png" width="260" alt="InputDeviceSelectionSummary"> | <img src="gallery/ChoiceBoxSummary.png" width="260" alt="ChoiceBoxSummary"> | <img src="gallery/MessageBoxSummary.png" width="260" alt="MessageBoxSummary"> | <img src="gallery/MessageBoxSimpleSummary.png" width="260" alt="MessageBoxSimpleSummary"> |
+| <img src="gallery/MessageBoxWizardSummary.png" width="260" alt="MessageBoxWizardSummary"> | <img src="gallery/WizardSummary.png" width="260" alt="WizardSummary"> | <img src="gallery/LanguageWizardSummary.png" width="260" alt="LanguageWizardSummary"> | <img src="gallery/TimerEditListSummary.png" width="260" alt="TimerEditListSummary"> |
+| <img src="gallery/PowerTimerEditListSummary.png" width="260" alt="PowerTimerEditListSummary"> | <img src="gallery/AboutSummary.png" width="260" alt="AboutSummary"> | <img src="gallery/ServiceInfoSummary.png" width="260" alt="ServiceInfoSummary"> | <img src="gallery/CommitInfoSummary.png" width="260" alt="CommitInfoSummary"> |
