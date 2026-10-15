@@ -1,43 +1,31 @@
 # Gallery
 
-The screens of the skin at the native resolution of the display (396x240 pixels). The pictures were taken with test texts.
+The screens of the skin. The pictures were taken with test texts at the native resolution of the display (396x240 pixels) and are shown smaller here.
 
-| Channel list | Programme guide | Programme guide (multi) |
-|:---:|:---:|:---:|
-| ![Channel list](gallery/ChannelSelectionSummary.png) | ![Programme guide](gallery/EPGSelectionSummary.png) | ![Programme guide (multi)](gallery/EPGSelectionMultiSummary.png) |
+| Channel list | Programme guide | Programme guide (multi) | Programme guide (graphical) |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/ChannelSelectionSummary.png" width="240" alt="Channel list"> | <img src="gallery/EPGSelectionSummary.png" width="240" alt="Programme guide"> | <img src="gallery/EPGSelectionMultiSummary.png" width="240" alt="Programme guide (multi)"> | <img src="gallery/GraphicalEPGSummary.png" width="240" alt="Programme guide (graphical)"> |
 
-| Programme guide (graphical) | Graphical guide in the infobar | Number zap |
-|:---:|:---:|:---:|
-| ![Programme guide (graphical)](gallery/GraphicalEPGSummary.png) | ![Graphical guide in the infobar](gallery/GraphicalInfoBarEPGSummary.png) | ![Number zap](gallery/NumberZapSummary.png) |
+| Graphical guide in the infobar | Number zap | Movie player | Movie list |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/GraphicalInfoBarEPGSummary.png" width="240" alt="Graphical guide in the infobar"> | <img src="gallery/NumberZapSummary.png" width="240" alt="Number zap"> | <img src="gallery/InfoBarMoviePlayerSummary.png" width="240" alt="Movie player"> | <img src="gallery/MovieSelectionSummary.png" width="240" alt="Movie list"> |
 
-| Movie player | Movie list | Event information |
-|:---:|:---:|:---:|
-| ![Movie player](gallery/InfoBarMoviePlayerSummary.png) | ![Movie list](gallery/MovieSelectionSummary.png) | ![Event information](gallery/EventViewSummary.png) |
+| Event information | Event information (simple) | Menu | Setup |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/EventViewSummary.png" width="240" alt="Event information"> | <img src="gallery/EventViewSimpleSummary.png" width="240" alt="Event information (simple)"> | <img src="gallery/MenuSummary.png" width="240" alt="Menu"> | <img src="gallery/SetupSummary.png" width="240" alt="Setup"> |
 
-| Event information (simple) | Menu | Setup |
-|:---:|:---:|:---:|
-| ![Event information (simple)](gallery/EventViewSimpleSummary.png) | ![Menu](gallery/MenuSummary.png) | ![Setup](gallery/SetupSummary.png) |
+| Plugin browser | Skin selector | Language selection | Tuner selection |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/PluginBrowserSummary.png" width="240" alt="Plugin browser"> | <img src="gallery/SkinSelectorSummary.png" width="240" alt="Skin selector"> | <img src="gallery/LanguageSelectionSummary.png" width="240" alt="Language selection"> | <img src="gallery/NimSelectionSummary.png" width="240" alt="Tuner selection"> |
 
-| Plugin browser | Skin selector | Language selection |
-|:---:|:---:|:---:|
-| ![Plugin browser](gallery/PluginBrowserSummary.png) | ![Skin selector](gallery/SkinSelectorSummary.png) | ![Language selection](gallery/LanguageSelectionSummary.png) |
+| Input devices | Choice box | Message box | Message box (simple) |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/InputDeviceSelectionSummary.png" width="240" alt="Input devices"> | <img src="gallery/ChoiceBoxSummary.png" width="240" alt="Choice box"> | <img src="gallery/MessageBoxSummary.png" width="240" alt="Message box"> | <img src="gallery/MessageBoxSimpleSummary.png" width="240" alt="Message box (simple)"> |
 
-| Tuner selection | Input devices | Choice box |
-|:---:|:---:|:---:|
-| ![Tuner selection](gallery/NimSelectionSummary.png) | ![Input devices](gallery/InputDeviceSelectionSummary.png) | ![Choice box](gallery/ChoiceBoxSummary.png) |
+| Message box in a wizard | Timer list | Power timer list | About |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/MessageBoxWizardSummary.png" width="240" alt="Message box in a wizard"> | <img src="gallery/TimerEditListSummary.png" width="240" alt="Timer list"> | <img src="gallery/PowerTimerEditListSummary.png" width="240" alt="Power timer list"> | <img src="gallery/AboutSummary.png" width="240" alt="About"> |
 
-| Message box | Message box (simple) | Message box in a wizard |
-|:---:|:---:|:---:|
-| ![Message box](gallery/MessageBoxSummary.png) | ![Message box (simple)](gallery/MessageBoxSimpleSummary.png) | ![Message box in a wizard](gallery/MessageBoxWizardSummary.png) |
-
-| Timer list | Power timer list | About |
-|:---:|:---:|:---:|
-| ![Timer list](gallery/TimerEditListSummary.png) | ![Power timer list](gallery/PowerTimerEditListSummary.png) | ![About](gallery/AboutSummary.png) |
-
-| Service information | Commit information | Wizard |
-|:---:|:---:|:---:|
-| ![Service information](gallery/ServiceInfoSummary.png) | ![Commit information](gallery/CommitInfoSummary.png) | ![Wizard](gallery/WizardSummary.png) |
-
-| Language wizard |
-|:---:|
-| ![Language wizard](gallery/LanguageWizardSummary.png) |
+| Service information | Commit information | Wizard | Language wizard |
+|:---:|:---:|:---:|:---:|
+| <img src="gallery/ServiceInfoSummary.png" width="240" alt="Service information"> | <img src="gallery/CommitInfoSummary.png" width="240" alt="Commit information"> | <img src="gallery/WizardSummary.png" width="240" alt="Wizard"> | <img src="gallery/LanguageWizardSummary.png" width="240" alt="Language wizard"> |
