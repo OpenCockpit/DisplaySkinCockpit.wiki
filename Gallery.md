@@ -1,73 +1,61 @@
 # Gallery
 
-The screens of the skin, grouped by kind. The pictures were taken with test texts at the native resolution of the display (396x240 pixels) and are shown smaller here. Point at a picture to see which screen it is.
+The screens of the skin, grouped by kind. The pictures were taken with test texts at the native resolution of the display (396x240 pixels) and are shown at half size here. Click a picture to see it in full size.
 
 ## Television
 
-<p>
-<img src="gallery/ChannelSelectionSummary.png" width="200" alt="Channel list" title="Channel list">
-<img src="gallery/EPGSelectionSummary.png" width="200" alt="Guide" title="Guide">
-<img src="gallery/EPGSelectionMultiSummary.png" width="200" alt="Guide (multi)" title="Guide (multi)">
-<img src="gallery/GraphicalEPGSummary.png" width="200" alt="Guide (graphical)" title="Guide (graphical)">
-<img src="gallery/GraphicalInfoBarEPGSummary.png" width="200" alt="Guide (graphical, in the infobar)" title="Guide (graphical, in the infobar)">
-<img src="gallery/NumberZapSummary.png" width="200" alt="Number zap" title="Number zap">
-<img src="gallery/EventViewSummary.png" width="200" alt="Event information" title="Event information">
-<img src="gallery/EventViewSimpleSummary.png" width="200" alt="Event information (simple)" title="Event information (simple)">
-</p>
+[![Channel list](gallery/small/ChannelSelectionSummary.png)](gallery/ChannelSelectionSummary.png)
+[![Guide](gallery/small/EPGSelectionSummary.png)](gallery/EPGSelectionSummary.png)
+[![Guide (multi)](gallery/small/EPGSelectionMultiSummary.png)](gallery/EPGSelectionMultiSummary.png)
+[![Guide (graphical)](gallery/small/GraphicalEPGSummary.png)](gallery/GraphicalEPGSummary.png)
+[![Guide (graphical, in the infobar)](gallery/small/GraphicalInfoBarEPGSummary.png)](gallery/GraphicalInfoBarEPGSummary.png)
+[![Number zap](gallery/small/NumberZapSummary.png)](gallery/NumberZapSummary.png)
+[![Event information](gallery/small/EventViewSummary.png)](gallery/EventViewSummary.png)
+[![Event information (simple)](gallery/small/EventViewSimpleSummary.png)](gallery/EventViewSimpleSummary.png)
 
 In this order: Channel list, Guide, Guide (multi), Guide (graphical), Guide (graphical, in the infobar), Number zap, Event information, Event information (simple).
 
 ## Movies
 
-<p>
-<img src="gallery/InfoBarMoviePlayerSummary.png" width="200" alt="Movie player" title="Movie player">
-<img src="gallery/MovieSelectionSummary.png" width="200" alt="Movie list" title="Movie list">
-</p>
+[![Movie player](gallery/small/InfoBarMoviePlayerSummary.png)](gallery/InfoBarMoviePlayerSummary.png)
+[![Movie list](gallery/small/MovieSelectionSummary.png)](gallery/MovieSelectionSummary.png)
 
 In this order: Movie player, Movie list.
 
 ## Menus and lists
 
-<p>
-<img src="gallery/MenuSummary.png" width="200" alt="Menu" title="Menu">
-<img src="gallery/SetupSummary.png" width="200" alt="Setup" title="Setup">
-<img src="gallery/PluginBrowserSummary.png" width="200" alt="Plugin browser" title="Plugin browser">
-<img src="gallery/SkinSelectorSummary.png" width="200" alt="Skin selector" title="Skin selector">
-<img src="gallery/LanguageSelectionSummary.png" width="200" alt="Language selection" title="Language selection">
-<img src="gallery/NimSelectionSummary.png" width="200" alt="Tuner selection" title="Tuner selection">
-<img src="gallery/InputDeviceSelectionSummary.png" width="200" alt="Input devices" title="Input devices">
-</p>
+[![Menu](gallery/small/MenuSummary.png)](gallery/MenuSummary.png)
+[![Setup](gallery/small/SetupSummary.png)](gallery/SetupSummary.png)
+[![Plugin browser](gallery/small/PluginBrowserSummary.png)](gallery/PluginBrowserSummary.png)
+[![Skin selector](gallery/small/SkinSelectorSummary.png)](gallery/SkinSelectorSummary.png)
+[![Language selection](gallery/small/LanguageSelectionSummary.png)](gallery/LanguageSelectionSummary.png)
+[![Tuner selection](gallery/small/NimSelectionSummary.png)](gallery/NimSelectionSummary.png)
+[![Input devices](gallery/small/InputDeviceSelectionSummary.png)](gallery/InputDeviceSelectionSummary.png)
 
 In this order: Menu, Setup, Plugin browser, Skin selector, Language selection, Tuner selection, Input devices.
 
 ## Dialogs and wizards
 
-<p>
-<img src="gallery/ChoiceBoxSummary.png" width="200" alt="Choice box" title="Choice box">
-<img src="gallery/MessageBoxSummary.png" width="200" alt="Message box" title="Message box">
-<img src="gallery/MessageBoxSimpleSummary.png" width="200" alt="Message box (simple)" title="Message box (simple)">
-<img src="gallery/MessageBoxWizardSummary.png" width="200" alt="Message box in a wizard" title="Message box in a wizard">
-<img src="gallery/WizardSummary.png" width="200" alt="Wizard" title="Wizard">
-<img src="gallery/LanguageWizardSummary.png" width="200" alt="Language wizard" title="Language wizard">
-</p>
+[![Choice box](gallery/small/ChoiceBoxSummary.png)](gallery/ChoiceBoxSummary.png)
+[![Message box](gallery/small/MessageBoxSummary.png)](gallery/MessageBoxSummary.png)
+[![Message box (simple)](gallery/small/MessageBoxSimpleSummary.png)](gallery/MessageBoxSimpleSummary.png)
+[![Message box in a wizard](gallery/small/MessageBoxWizardSummary.png)](gallery/MessageBoxWizardSummary.png)
+[![Wizard](gallery/small/WizardSummary.png)](gallery/WizardSummary.png)
+[![Language wizard](gallery/small/LanguageWizardSummary.png)](gallery/LanguageWizardSummary.png)
 
 In this order: Choice box, Message box, Message box (simple), Message box in a wizard, Wizard, Language wizard.
 
 ## Timers
 
-<p>
-<img src="gallery/TimerEditListSummary.png" width="200" alt="Timer list" title="Timer list">
-<img src="gallery/PowerTimerEditListSummary.png" width="200" alt="Power timer list" title="Power timer list">
-</p>
+[![Timer list](gallery/small/TimerEditListSummary.png)](gallery/TimerEditListSummary.png)
+[![Power timer list](gallery/small/PowerTimerEditListSummary.png)](gallery/PowerTimerEditListSummary.png)
 
 In this order: Timer list, Power timer list.
 
 ## System
 
-<p>
-<img src="gallery/AboutSummary.png" width="200" alt="About" title="About">
-<img src="gallery/ServiceInfoSummary.png" width="200" alt="Service information" title="Service information">
-<img src="gallery/CommitInfoSummary.png" width="200" alt="Commit information" title="Commit information">
-</p>
+[![About](gallery/small/AboutSummary.png)](gallery/AboutSummary.png)
+[![Service information](gallery/small/ServiceInfoSummary.png)](gallery/ServiceInfoSummary.png)
+[![Commit information](gallery/small/CommitInfoSummary.png)](gallery/CommitInfoSummary.png)
 
 In this order: About, Service information, Commit information.
