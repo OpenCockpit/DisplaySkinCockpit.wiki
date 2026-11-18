@@ -4,7 +4,7 @@ DisplaySkinCockpit is a skin for the front panel display of Enigma2 receivers wi
 
 ![Preview](prev.png)
 
-The skin has no decoration apart from a dark blue background. Titles are in a light cyan, and the text is large and easy to read.
+The skin has no decoration apart from a dark background. The text is large and easy to read.
 
 ## Pages
 
