@@ -4,7 +4,7 @@ This page is for those who want to change the skin or add a screen.
 
 ## The sources
 
-The skin is written in the YAML format of [SkinForge](https://github.com/OpenCockpit/SkinForge/wiki). The files are in `src/skin/default/`:
+The skin is written in the YAML format of [SkinMosaic](https://github.com/OpenCockpit/SkinMosaic/wiki). The files are in `src/skin/default/`:
 
 | File | Content |
 |---|---|
@@ -24,7 +24,7 @@ The shared definitions of the display skins are in the `Common` folder of the Co
 
 ## Building
 
-`ymlcompile` turns `skin.yml` and the files it includes into one `skin.xml`. The build renames it to `skin_display.xml`, the name Enigma2 expects for a display skin, and installs it into `/usr/share/enigma2/display/DisplaySkinCockpit/` with the pictures. See the SkinForge wiki for the tools and for the language.
+`ymlcompile` turns `skin.yml` and the files it includes into one `skin.xml`. The build renames it to `skin_display.xml`, the name Enigma2 expects for a display skin, and installs it into `/usr/share/enigma2/display/DisplaySkinCockpit/` with the pictures. See the SkinMosaic wiki for the tools and for the language.
 
 ## Fonts and sizes
 
